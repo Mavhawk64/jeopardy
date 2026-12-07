@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz Studio</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="vendor/xlsx.mini.min.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header>
+    <button id="home" class="brand">Quiz Studio</button>
+    <nav id="game-nav" aria-label="Game views" hidden>
+      <button id="edit" aria-pressed="false">Editor</button>
+      <button id="play" aria-pressed="true">Play</button>
+    </nav>
+  </header>
+  <main>
+    <section class="heading">
+      <div><p id="mode"></p><h1 id="title" tabindex="-1"></h1></div>
+      <div id="actions" class="actions"></div>
+    </section>
+    <p id="status" role="status" hidden></p>
+    <section id="content" aria-label="Game"></section>
+  </main>
+  <dialog id="clue" aria-labelledby="question">
+    <form method="dialog"><button class="close" aria-label="Close clue">×</button></form>
+    <p id="clue-label" class="eyebrow"></p>
+    <h2 id="question"></h2>
+    <p id="answer" hidden></p>
+    <div class="actions">
+      <button id="reveal" class="primary">Reveal answer</button>
+      <button id="use" hidden>Mark used</button>
+    </div>
+  </dialog>
+  <dialog id="export-dialog" aria-labelledby="export-title">
+    <form method="dialog"><button class="close" aria-label="Close export options">×</button></form>
+    <h2 id="export-title">Export As</h2>
+    <div id="export-options" class="stack"></div>
+  </dialog>
+  <dialog id="template-dialog" aria-labelledby="template-title">
+    <form method="dialog"><button class="close" aria-label="Close template options">×</button></form>
+    <h2 id="template-title">Download the template!</h2>
+    <div id="template-options" class="stack"></div>
+  </dialog>
+</body>
+</html>
