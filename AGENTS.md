@@ -16,8 +16,8 @@ or implementation specification until the format is finalized.
 
 The two-CSV approach is a reasonable starting point:
 
-- `shown.csv`: category names, point values, and clue text.
-- `solution.csv`: answers or responses in the exact same grid positions.
+- `clues.csv`: category names, point values, and clue text.
+- `answers.csv`: answers or responses in the exact same grid positions.
 
 The format should support category names and point values, but it may need additional
 metadata for Daily Doubles and Final Jeopardy!. A consistent data model would be easier
